@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+RetailPulse/
+.git/
+.ipynb_checkpoints/
+mlruns/
+models/
+reports/

@@ -1,0 +1,27 @@
+# Virtual Environment
+RetailPulse/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models / generated files
+models/*.pkl
+models/*.h5
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
